@@ -37,6 +37,7 @@ Using SQL views meant most of the calculations were completed before the data wa
 -Sales volume by seasonality
 -Sales volume by price range
 -price by product terms and price range
+-price by term
 -Total revenue
 -Total price
 -Total sales
