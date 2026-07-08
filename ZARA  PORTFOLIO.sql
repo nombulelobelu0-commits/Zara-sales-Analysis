@@ -79,7 +79,7 @@ order by 2 desc;
 
 
 
--- count of pruduct
+-- count of product
 select  count( `brand` ) AS grand_total_product  
 from zara3;
 -- group by `brand`;
