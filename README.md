@@ -90,7 +90,7 @@ Products sold without promotions recorded slightly higher sales than promoted pr
 Jackets generated the highest revenue of all product types, with medium-priced jackets contributing the largest share. Sweaters, T-shirts, and shoes recorded lower revenue, while jeans generated the least. This suggests that jackets were the store's strongest-performing product category, particularly within the medium price range.
 
 ## Conclusion ##
-The analysis shows that product placement and pricing had a greater influence on sales than promotions or seasonality. Lower-priced products consistently recorded the highest sales volumes, while products displayed in aisle locations performed better than those placed elsewhere in the store. Jackets were the strongest-performing product category in both sales volume and revenue. These findings provide a clearer understanding of the sales patterns within the dataset and can support future business decisions.
+Product placement and pricing appear to have the greatest influence on sales performance, while promotions and seasonality have a relatively smaller impact. Lower-priced products consistently recorded the highest sales volumes, and products displayed in aisle locations outperformed those placed elsewhere in the store. The Men's section accounted for the majority of sales, while jackets emerged as the highest revenue-generating product category. Overall, the findings suggest that focusing on affordable products, strategic product placement, and high-performing product categories can help maximise sales and support more informed merchandising decisions.
 
 **Repository Contents**
 ZARA_SALES_DATA_CLEANING.sql – SQL scripts used for data cleaning
