@@ -2,7 +2,7 @@ select *
 from zara;
 
 -- firstly we cannot edit the data from the original table so we create a second table called 
--- zara2(copy to click board and then create statement)
+-- zara2
 
 
 CREATE TABLE `zara2` (
@@ -39,7 +39,7 @@ From zara2;
 
 -- now our zara2 table is filled
 
--- step2. now we have a second table that we can use to clean the data
+--  now we have a second table that we can use to clean the data
 --  removing columns that are not usefull
 
 ALTER TABLE zara2 
@@ -50,7 +50,7 @@ DROP COLUMN `description`;
 select * 
 From zara2;
 
--- step 3. removing duplicates
+--  removing duplicates
 -- check for duplicates using a CTE
 
 WITH duplicate_cte AS (
@@ -64,7 +64,7 @@ SELECT *
 FROM duplicate_cte 
 WHERE row_num > 1;
 
--- step 5.Standardize Data
+--Standardize Data
 -- checking for hidden duplicates/typos
 
 select * 
