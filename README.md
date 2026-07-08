@@ -68,28 +68,28 @@ Price by Product Type and Price Range
 terms by Revenue
 
 ## Key Findings ##
-*Product Position*
+*Product Position*:
 Products displayed in the aisle recorded the highest sales volume, followed by end-cap displays. Products placed at the front of the store had the lowest sales volume, suggesting that items positioned inside the store received more customer attention.
 
-*Section*
+*Section*:
 The Men's section recorded much higher sales than the Women's section. Based on this dataset, men's products accounted for most of the total sales volume.
 
-*Price Range*
+*Price Range*:
 Lower-priced products accounted for the largest share of sales, while expensive products made up only a small portion. This suggests that customers purchased more affordable products more frequently.
 
-*Seasonality*
+*Seasonality*:
 Sales of seasonal and non-seasonal products were very similar. Seasonal products sold slightly more units, but demand remained fairly consistent across both groups.
 
-*Product Performance*
+*Product Performance*:
 Jackets generated the highest revenue and also recorded the largest sales volume. Jeans had the lowest sales volume of all product categories.
 
-*Promotions*
+*Promotions*:
 Products sold without promotions recorded slightly higher sales than promoted products. This suggests that promotions were not the main factor influencing purchasing behaviour in this dataset.
 
-*Terms(product type)*
+*Terms(product type)*:
 Jackets generated the highest revenue of all product types, with medium-priced jackets contributing the largest share. Sweaters, T-shirts, and shoes recorded lower revenue, while jeans generated the least. This suggests that jackets were the store's strongest-performing product category, particularly within the medium price range.
 
-## Conclusion ##
+## Conclusion ##:
 Product placement and pricing appear to have the greatest influence on sales performance, while promotions and seasonality have a relatively smaller impact. Lower-priced products consistently recorded the highest sales volumes, and products displayed in aisle locations outperformed those placed elsewhere in the store. The Men's section accounted for the majority of sales, while jackets emerged as the highest revenue-generating product category. Overall, the findings suggest that focusing on affordable products, strategic product placement, and high-performing product categories can help maximise sales and support more informed merchandising decisions.
 
 **Repository Contents**
