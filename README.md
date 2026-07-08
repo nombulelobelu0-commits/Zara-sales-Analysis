@@ -37,7 +37,7 @@ Using SQL views meant most of the calculations were completed before the data wa
 -Sales volume by seasonality
 -Sales volume by price range
 -price by product terms and price range
--price by term
+-Revenue by term
 -Total revenue
 -Total price
 -Total sales
@@ -65,7 +65,7 @@ Sales by Seasonality
 Sales by Price Range
 Sales by Section
 Price by Product Type and Price Range
-terms by price
+terms by Revenue
 
 ## Key Findings ##
 *Product Position*
